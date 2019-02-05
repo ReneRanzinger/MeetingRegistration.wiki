@@ -162,12 +162,13 @@ Web service to add a new fee entity for an existing conference. Fee entities can
 ```
 
 **Response**:
+```JSON
 {
     "statusCode": 201,
     "message": "New Fee Added",
     "status": "success"
 }
-
+```
 ## Update a Fee entity
 
 Web service to update a fee entity. Fee entities are updated separately than updating a conference. 
@@ -185,12 +186,13 @@ Web service to update a fee entity. Fee entities are updated separately than upd
 ```
 
 **Response**:
+```JSON
 {
     "statusCode": 201,
     "message": "Fee Updated",
     "status": "success"
 }
-
+```
 ## Delete a Fee entity.
 
 Web service to delete a fee entity. A fee entity can only be deleted if no participants have already registered using this fee entity.
