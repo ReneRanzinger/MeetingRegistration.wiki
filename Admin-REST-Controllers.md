@@ -7,7 +7,7 @@ Using spring-boot's inbuild login endpoint and using UsernamePasswordAuthenticat
 **Endpoint**: /login
 
 **Request**:
-```json
+```JSON
 {
 "username": "admin",
 "password":"password"
@@ -28,11 +28,13 @@ This authorization token will be sent with every successive web service call for
 Web service to retrieve list of all the conferences. Only returns conference Id, conference name and registration start - end dates. 
 
 **Endpoint**: /conference/allconferences
-**Authentication**: required
-**Request**: No JSON request object required
-**Response**:
 
-```json
+**Authentication**: required
+
+**Request**: No JSON request object required
+
+**Response**:
+```JSON
 [
     {
         "id": 1,
