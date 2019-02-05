@@ -82,7 +82,13 @@ Web service to view detailed information regarding a conference.
             "amount": 0
         }
     ],
-    "promoCodes": []
+    "promoCodes": [
+        {
+            "promotionCodeId": 1,
+            "code": "Code 01",
+            "description": "New code"
+        }
+    ]
 }
 ```
 
@@ -213,3 +219,71 @@ Web service to delete a fee entity. A fee entity can only be deleted if no parti
 ```
 
 ## Adding a new promo code
+
+Web service to add a new promo code entity for a conference. Prior to adding a new promo code the conference must be successfully added and assigned a unique conference Id.
+
+**Endpoint**: /promo/addNew/{conferenceId}
+
+**Authorization**: required
+
+**Request**: POST
+```JSON
+{
+"code": "Code 01",
+"description":"New code"
+}
+```
+
+**Response**:
+```JSON
+{
+    "statusCode": 201,
+    "message": "New promo code added",
+    "status": "success"
+}
+```
+
+## Update a promo code entity
+
+Web service to update an existing promo code entity. Each promo code entity is updated separately and in isolation with conference update.
+
+**Endpoint**: /promo/update/{promoCodeId}
+
+**Authorization**: required
+
+**Request**: PUT/POST
+```JSON
+{
+"code": "Code 01",
+"description":"New code"
+}
+```
+
+**Response**:
+```JSON
+{
+    "statusCode": 201,
+    "message": "Promo code updated",
+    "status": "success"
+}
+```
+
+## Delete a promo code
+
+Web service to delete a promo code entity. Unlike Fee entity, promo code entity does not require to check if any participant has registered with this promo code or not because it does not violate any foreign ket consistency rules of the database.
+
+
+**Endpoint**: /promo/delete/{promoCodeId}
+
+**Authorization**: required
+
+**Request**: DELETE/GET
+
+**Response**:
+```JSON
+{
+    "statusCode": 201,
+    "message": "Promo Code Deleted Successfully",
+    "status": "success"
+}
+```
