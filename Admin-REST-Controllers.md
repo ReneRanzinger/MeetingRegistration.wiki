@@ -145,4 +145,68 @@ Web service to update an existing conference.
     "status": "success"
 }
 ```
+## Adding a new Fee to a conference
+
+Web service to add a new fee entity for an existing conference. Fee entities can only be added once the conference is successfully added and assigned a unique conference Id.
+
+**Endpoint**: /fee/addNew/{conferenceId}
+
+**Authorization**: required
+
+**Request**: POST
+```JSON
+{
+"name": "Fee 01",
+"amount":100.00
+}
+```
+
+**Response**:
+{
+    "statusCode": 201,
+    "message": "New Fee Added",
+    "status": "success"
+}
+
+## Update a Fee entity
+
+Web service to update a fee entity. Fee entities are updated separately than updating a conference. 
+
+**Endpoint**: /fee/update/{feeId}
+
+**Authorization**: required
+
+**Request**: PUT/POST
+```JSON
+{
+"name": "Fee 01",
+"amount":100.00
+}
+```
+
+**Response**:
+{
+    "statusCode": 201,
+    "message": "Fee Updated",
+    "status": "success"
+}
+
+## Delete a Fee entity.
+
+Web service to delete a fee entity. A fee entity can only be deleted if no participants have already registered using this fee entity.
+
+**Endpoint**: /fee/delete/{feeId}
+
+**Authorization**: required
+
+**Request**: DELETE/GET
+
+**Response**:
+```JSON
+{
+    "statusCode": 201,
+    "message": "Fee Delete Successfully",
+    "status": "success"
+}
+```
 
