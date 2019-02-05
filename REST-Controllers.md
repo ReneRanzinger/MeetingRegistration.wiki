@@ -9,12 +9,12 @@ Using spring-boot's inbuild login endpoint and using UsernamePasswordAuthenticat
 **Endpoint**: /login
 
 **Request**:
-
+```json
 {
 "username": "admin",
 "password":"password"
 }
-
+```
 **Response**:
 
 Success: Headers should include an authorization token as
