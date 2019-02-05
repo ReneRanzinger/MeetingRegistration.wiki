@@ -212,3 +212,4 @@ Web service to delete a fee entity. A fee entity can only be deleted if no parti
 }
 ```
 
+## Adding a new promo code
