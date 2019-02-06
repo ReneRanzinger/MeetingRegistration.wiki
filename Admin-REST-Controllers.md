@@ -361,10 +361,17 @@ Web service to view all the registered participants for a conference.
 
 Web service to delete a participant.
 
-**Endpoint**: /participant
+**Endpoint**: /participant/delete/{participantId}
 
-**Authorization**:
+**Authorization**: required
 
-**Request**:
+**Request**: DELETE/GET
 
-**Repsonse**:
+**Repsonse**: 
+```JSON
+{
+    "statusCode": 201,
+    "message": "Participant Deleted Successfully",
+    "status": "success"
+}
+```
