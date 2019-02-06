@@ -9,7 +9,7 @@ Using spring-boot's inbuild login endpoint and using UsernamePasswordAuthenticat
 **Request**: POST
 ```JSON
 {
-"username": "admin",
+"username": "username",
 "password":"password"
 }
 ```
@@ -356,3 +356,15 @@ Web service to view all the registered participants for a conference.
     }
 ]
 ```
+
+## Delete a participant
+
+Web service to delete a participant.
+
+**Endpoint**: /participant
+
+**Authorization**:
+
+**Request**:
+
+**Repsonse**:
