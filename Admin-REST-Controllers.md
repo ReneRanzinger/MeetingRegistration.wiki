@@ -272,7 +272,6 @@ Web service to update an existing promo code entity. Each promo code entity is u
 
 Web service to delete a promo code entity. Unlike Fee entity, promo code entity does not require to check if any participant has registered with this promo code or not because it does not violate any foreign ket consistency rules of the database.
 
-
 **Endpoint**: /promo/delete/{promoCodeId}
 
 **Authorization**: required
@@ -286,4 +285,74 @@ Web service to delete a promo code entity. Unlike Fee entity, promo code entity 
     "message": "Promo Code Deleted Successfully",
     "status": "success"
 }
+```
+
+## Get all participants list for a conference
+
+Web service to view all the registered participants for a conference.
+
+**Endpoint**: /participant/allParticipants/{conferenceId}
+
+**Authorization**: required
+
+**Request**: GET
+
+**Response**: 
+```JSON
+[
+    {
+        "participantId": 550011,
+        "title": "Mr.",
+        "firstName": "V",
+        "middleName": "",
+        "lastName": "J",
+        "department": "CS",
+        "institution": "UGA",
+        "email": "abc@gmail.com",
+        "address": "",
+        "phone": "",
+        "profession": "Stundet",
+        "promotionCode": "",
+        "fee": {
+            "feeId": 1,
+            "name": "Standard Fee",
+            "amount": 0
+        },
+        "comment": "",
+        "registrationTime": "2018-09-17T18:49:27.723+0000",
+        "payed": false,
+        "abstractTitle": null,
+        "abstrct": null,
+        "diet": "",
+        "abstractFileName": null,
+        "considerTalk": false
+    },
+    {
+        "participantId": 550013,
+        "title": "Mr.",
+        "firstName": "A",
+        "middleName": "",
+        "lastName": "B",
+        "department": "Chemistry",
+        "institution": "UGA",
+        "email": "def@gmail.com",
+        "address": "Athens",
+        "phone": "7627280000",
+        "profession": "Scientist",
+        "promotionCode": "",
+        "fee": {
+            "feeId": 1,
+            "name": "Standard Fee",
+            "amount": 0
+        },
+        "comment": "No comment",
+        "registrationTime": "2018-10-19T17:52:29.567+0000",
+        "payed": false,
+        "abstractTitle": null,
+        "abstrct": null,
+        "diet": "Vegan",
+        "abstractFileName": null,
+        "considerTalk": false
+    }
+]
 ```
