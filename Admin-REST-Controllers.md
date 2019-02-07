@@ -130,7 +130,7 @@ Web service to update an existing conference.
 
 **Authorization**: required
 
-**Request**: PUT/POST
+**Request**: PUT
 ```JSON
 {
 	"conferenceName":"Test Conference",
@@ -183,7 +183,7 @@ Web service to update a fee entity. Fee entities are updated separately than upd
 
 **Authorization**: required
 
-**Request**: PUT/POST
+**Request**: PUT
 ```JSON
 {
 "name": "Fee 01",
@@ -207,7 +207,7 @@ Web service to delete a fee entity. A fee entity can only be deleted if no parti
 
 **Authorization**: required
 
-**Request**: DELETE/GET
+**Request**: DELETE
 
 **Response**:
 ```JSON
@@ -251,7 +251,7 @@ Web service to update an existing promo code entity. Each promo code entity is u
 
 **Authorization**: required
 
-**Request**: PUT/POST
+**Request**: PUT
 ```JSON
 {
 "code": "Code 01",
@@ -276,7 +276,7 @@ Web service to delete a promo code entity. Unlike Fee entity, promo code entity 
 
 **Authorization**: required
 
-**Request**: DELETE/GET
+**Request**: DELETE
 
 **Response**:
 ```JSON
@@ -365,7 +365,7 @@ Web service to delete a participant.
 
 **Authorization**: required
 
-**Request**: DELETE/GET
+**Request**: DELETE
 
 **Repsonse**: 
 ```JSON
