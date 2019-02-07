@@ -111,3 +111,28 @@ Web service to get information conference information with the status code, show
 
 ## Abstract Submission
 
+Web service to accept the multipart form-data and perform the validation for an existing participant. If there exists a participant with a confirmation number and email address then save the abstract file submitted with the form data else throws an entity not found exception.
+
+**Endpoint**: /abstract/add
+
+**Authorization**: not required
+
+**Request**: POST
+
+consumes: multipart/form-data
+
+```JavaScript
+var formData = new FormData();
+    formData.append("confirmationNumber",$("#confirmation_number").val());
+    formData.append("email",$("#email").val());
+    formData.append("abstractTitle",$("#abstract_title").val());
+    formData.append("file",document.getElementById('browseButton').files[0]);
+    formData.append("considerTalk",$("#short_talk").val());
+```
+
+**Response**:
+{
+    "statusCode": 201,
+    "message": "Abstract successfully added",
+    "status": "success"
+}
