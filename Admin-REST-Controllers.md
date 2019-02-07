@@ -375,3 +375,15 @@ Web service to delete a participant.
     "status": "success"
 }
 ```
+
+## Download all participants.
+
+Webservice to download all the participants for a conference into Microsoft Excel file and save it to local mac or pc.
+
+**Endpoint**: /participant/download/{conference_code}
+
+**Authorization**: required
+
+**Request**: GET
+
+**Response**: Excel file to be saved as or downloaded to your local system.
