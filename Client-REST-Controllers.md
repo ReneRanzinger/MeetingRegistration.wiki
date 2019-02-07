@@ -69,9 +69,45 @@ Web service to enable client/participant registrations. It receives a new partic
 ```
 
 **Response**:
-
+```JSON
+{
+    "statusCode": 201,
+    "message": "**-- Confirmation Text from email --**",
+    "status": "success"
+}
+```
 
 ## Abstract Info/Status
 
+Web service to get information conference information with the status code, showing the status of the abstract submission schedule. If no conference exists with given conference code, an entity not found exception is thrown. 
+
+*  statusCode = -1      i.e. abstract submission for following conference is over.
+*  statusCode = 0	i.e. abstract submission for following conference is online.
+*  statusCode = 1	i.e. abstract submission for following conference is not started.
+
+**Endpoint**: /abstract/info/{conference_code}
+
+**Authorization**: not required
+
+**Request**: GET
+
+**Response**: 
+```JSON
+{
+    "conferenceCode": "XABKSHRKZU",
+    "registrationStart": "Saturday, September 01 2018",
+    "registrationEnd": "Monday, November 05 2018",
+    "abstractStart": "Saturday, September 01 2018",
+    "abstractEnd": "Saturday, September 01 2018",
+    "statusCode": -1,
+    "fees": [
+        {
+            "name": "Standard Fee",
+            "amount": 0
+        }
+    ]
+}
+```
 
 ## Abstract Submission
+
