@@ -13,7 +13,7 @@ Web service to get conference information with the status code, showing the stat
 **Endpoint 1**: /registration/info/{conference_code}
 **Endpoint 2**: /registration/info/{conference_code}/{post_reg_code}
 
-**Authentication**: required
+**Authorization**: not required
 
 **Request**: GET
 
@@ -39,6 +39,36 @@ Web service to get conference information with the status code, showing the stat
 
 Web service to enable client/participant registrations. It receives a new participant object, perform checks for validity of conference, unique registrations and valid promo codes. If everything is valid it registers the new participant into the database and sends the participant a confirmation email.
 
+**Endpoint**: /registration/register
+
+**Authorization**: not required
+
+**Request**: POST
+```JSON
+{
+	"conferenceCode":"XABKSHRKZU",
+	"title":"Mr.",
+	"firstName" : "A",
+	"middleName": "B",
+	"lastName":"C",
+	"department" : "Chemistry",
+	"institution" : "UGA",
+	"email": "abc@gmail.com",
+	"address":"Athens",
+	"phone": "7627280000",
+	"profession":"Scientist",
+	"fee": 
+        {
+            "name": "Standard Fee",
+            "amount": 1000.0
+        },
+	"promotionCode":"",
+	"comment":"Some comment",
+	"diet":"Vegan"
+}
+```
+
+**Response**:
 
 
 ## Abstract Info/Status
