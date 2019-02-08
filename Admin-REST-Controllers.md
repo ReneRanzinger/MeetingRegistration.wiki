@@ -387,3 +387,15 @@ Webservice to download all the participants for a conference into Microsoft Exce
 **Request**: GET
 
 **Response**: Excel file to be saved as or downloaded to your local system.
+
+## Download Abstract files.
+
+Web service to download the abstract for each participant.
+
+**Endpoint**: /participant/downloadAbstract/{participantId}
+
+**Authorization**: required
+
+**Request**: GET
+
+**Response**: ResponseEntity with status ok and attachment of abstact file.
