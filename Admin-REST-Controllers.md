@@ -357,6 +357,30 @@ Web service to view all the registered participants for a conference.
 ]
 ```
 
+## Update fee information for a participant
+
+Web service to update fee information for a participant.
+
+**Endpoint**: /participant/update/{participantId}
+
+**Authorization**: required
+
+**Request**: PUT
+```JSON
+{
+    "status": "true"
+}
+```
+
+**Repsonse**: 
+```JSON
+{
+    "statusCode": 201,
+    "message": "Participant Deleted Successfully",
+    "status": "success"
+}
+```
+
 ## Delete a participant
 
 Web service to delete a participant.
